@@ -1,0 +1,2 @@
+zadanie[[:space:]]5/csv-to-sql.sql filter=lfs diff=lfs merge=lfs -text
+*.sql filter=lfs diff=lfs merge=lfs -text
