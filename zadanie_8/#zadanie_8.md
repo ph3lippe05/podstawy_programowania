@@ -1,0 +1,2 @@
+Do wykonania zadania użyliśmy polecenia:
+montage -label '%f' -tile 2x4 -page A4 -geometry '+10+10' $(ls -1 ~/dane/Projekty/podstawy_programowania/zadanie_7/zdjecia-obrobka/*.jpg | head -n 8) portfolio.pdf
